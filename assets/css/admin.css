@@ -1,0 +1,72 @@
+/* admin-panel/assets/css/admin.css */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    min-height: 100vh;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    background: #6366f1 !important;
+    box-shadow: 0 4px 12px rgba(99,102,241,0.3);
+}
+
+.form-control, .form-select {
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.2);
+}
+
+.btn-primary {
+    background: #6366f1;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-weight: 600;
+}
+
+.btn-danger {
+    background: #ef4444;
+    border-radius: 12px;
+}
+
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #f1f5f9;
+    color: #475569;
+    font-weight: 600;
+}
+
+.badge-published {
+    background: #10b981;
+    color: white;
+}
+
+.badge-draft {
+    background: #f59e0b;
+    color: white;
+}
+
+#imagePreview {
+    max-height: 400px;
+    border-radius: 16px;
+    margin-top: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
